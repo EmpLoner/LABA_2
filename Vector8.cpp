@@ -8,7 +8,7 @@ int main()
 {
     vector<string> words =
     {
-        "banana", "apple", "kiwi", "cherry"
+        "banana", "apple", "kiwi", "cherry", "kiwi"
     };
 
     string long_stroka="";
